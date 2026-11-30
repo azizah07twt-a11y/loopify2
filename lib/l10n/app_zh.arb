@@ -1,0 +1,14 @@
+{
+  "product": "产品",
+  "purchaseHistory": "购买记录",
+  "language": "语言",
+  "logout": "退出登录",
+  "editProfile": "编辑资料",
+  "username": "用户名",
+  "save": "保存",
+  "cancel": "取消",
+  "theme": "主题",
+  "light": "浅色",
+  "dark": "深色",
+  "chooseLanguage": "选择语言"
+}

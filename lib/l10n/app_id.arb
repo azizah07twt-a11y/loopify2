@@ -1,0 +1,14 @@
+{
+  "product": "Produk",
+  "purchaseHistory": "Riwayat pembelian",
+  "language": "Bahasa",
+  "logout": "Logout",
+  "editProfile": "Edit Profil",
+  "username": "Username",
+  "save": "Simpan",
+  "cancel": "Batal",
+  "theme": "Tema",
+  "light": "Terang",
+  "dark": "Gelap",
+  "chooseLanguage": "Pilih bahasa"
+}

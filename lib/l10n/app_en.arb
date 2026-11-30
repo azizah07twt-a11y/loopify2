@@ -1,0 +1,14 @@
+{
+  "product": "Products",
+  "purchaseHistory": "Purchase history",
+  "language": "Language",
+  "logout": "Logout",
+  "editProfile": "Edit Profile",
+  "username": "Username",
+  "save": "Save",
+  "cancel": "Cancel",
+  "theme": "Theme",
+  "light": "Light",
+  "dark": "Dark",
+  "chooseLanguage": "Choose language"
+}
